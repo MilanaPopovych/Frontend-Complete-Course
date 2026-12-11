@@ -1,0 +1,191 @@
+/* ===== Colour palette: deep teal + warm coral =====
+   Change these values to restyle the whole site. */
+
+/* Light theme (default) */
+:root {
+    --blog-primary: #0f766e;        /* teal: buttons, cards, active items */
+    --blog-primary-rgb: 15, 118, 110;
+    --blog-primary-dark: #115e59;   /* teal on hover */
+    --blog-link: #0f766e;           /* teal text: links, active menu item */
+    --blog-link-hover: #115e59;
+    --blog-accent: #f4845f;         /* coral: "Read more", "Subscribe" */
+    --blog-accent-dark: #e76f51;    /* coral on hover */
+    --blog-dark: #1e293b;           /* slate: footer */
+    --blog-dark-rgb: 30, 41, 59;
+    --blog-bg: #f6f4ef;             /* warm off-white page background */
+    --blog-bg-rgb: 246, 244, 239;
+    --blog-surface: #ffffff;        /* cards, lists, navbar */
+
+    /* Bootstrap colour variables */
+    --bs-primary: var(--blog-primary);
+    --bs-primary-rgb: var(--blog-primary-rgb);
+    --bs-dark-rgb: var(--blog-dark-rgb);
+    --bs-body-bg: var(--blog-bg);
+    --bs-body-bg-rgb: var(--blog-bg-rgb);
+    --bs-link-color: var(--blog-link);
+    --bs-link-color-rgb: var(--blog-primary-rgb);
+    --bs-link-hover-color: var(--blog-link-hover);
+}
+
+/* Dark theme: switched on by data-bs-theme="dark" on <html> (see js/main.js).
+   ":root[...]" is used so these values win over the light ones above. */
+:root[data-bs-theme="dark"] {
+    --blog-link: #2dd4bf;           /* lighter teal, readable on a dark background */
+    --blog-link-hover: #5eead4;
+    --blog-dark: #020617;           /* footer: darker than the page */
+    --blog-dark-rgb: 2, 6, 23;
+    --blog-bg: #0f172a;             /* deep navy page background */
+    --blog-bg-rgb: 15, 23, 42;
+    --blog-surface: #1e293b;        /* cards, lists, navbar */
+
+    --bs-body-color: #e2e8f0;
+    --bs-body-color-rgb: 226, 232, 240;
+    --bs-secondary-color: rgba(226, 232, 240, 0.7);
+    --bs-border-color: #334155;
+    --bs-link-color-rgb: 45, 212, 191;
+}
+
+/* Cards and list groups use the "surface" colour, so they stand out from the page */
+.card {
+    --bs-card-bg: var(--blog-surface);
+}
+.list-group {
+    --bs-list-group-bg: var(--blog-surface);
+    --bs-list-group-active-bg: var(--blog-primary);
+    --bs-list-group-active-border-color: var(--blog-primary);
+}
+.list-group-item-action:hover {
+    background-color: rgba(var(--blog-primary-rgb), 0.12);
+}
+.custom-nav.bg-body {
+    background-color: rgba(var(--blog-bg-rgb), 0.9) !important;
+}
+
+/* Logo text gradient */
+.brand-gradient{
+    background: var(--blog-primary); /* fallback for old browsers */
+    background: -webkit-linear-gradient(to right, var(--blog-primary), var(--blog-accent)); /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to right, var(--blog-primary), var(--blog-accent)); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    font-weight: 700;
+}
+[data-bs-theme="dark"] .brand-gradient {
+    background-image: linear-gradient(to right, var(--blog-link), var(--blog-accent));
+}
+
+/* Banner and page headers: photo with a teal tint so white text stays readable */
+.banner-holder, .main-page-header{
+    background-image:
+        linear-gradient(135deg, rgba(var(--blog-primary-rgb), 0.85), rgba(var(--blog-dark-rgb), 0.6)),
+        url(img/banner.jpg);
+    background-size: cover;
+    background-position: bottom;
+}
+.custom-nav{
+    backdrop-filter: blur(8px);
+}
+
+/* Filled teal and slate blocks (sidebar card, modal header, footer) */
+.text-bg-primary {
+    background-color: var(--blog-primary) !important;
+}
+.text-bg-dark {
+    background-color: var(--blog-dark) !important;
+}
+
+/* ===== Buttons ===== */
+/* Primary and success (search, "Subscribe", "Submit comment", back to top): teal */
+.btn-primary,
+.btn-success {
+    --bs-btn-bg: var(--blog-primary);
+    --bs-btn-border-color: var(--blog-primary);
+    --bs-btn-hover-bg: var(--blog-primary-dark);
+    --bs-btn-hover-border-color: var(--blog-primary-dark);
+    --bs-btn-active-bg: var(--blog-primary-dark);
+    --bs-btn-active-border-color: var(--blog-primary-dark);
+    --bs-btn-focus-shadow-rgb: var(--blog-primary-rgb);
+}
+/* The banner button sits on a teal header, so it gets the coral accent */
+.banner-content .btn-primary,
+/* Warning ("Read more", sidebar "Subscribe"): coral with dark text */
+.btn-warning {
+    --bs-btn-color: #1e293b;
+    --bs-btn-bg: var(--blog-accent);
+    --bs-btn-border-color: var(--blog-accent);
+    --bs-btn-hover-color: #1e293b;
+    --bs-btn-hover-bg: var(--blog-accent-dark);
+    --bs-btn-hover-border-color: var(--blog-accent-dark);
+    --bs-btn-active-color: #1e293b;
+    --bs-btn-active-bg: var(--blog-accent-dark);
+    --bs-btn-active-border-color: var(--blog-accent-dark);
+    --bs-btn-focus-shadow-rgb: 244, 132, 95;
+}
+
+/* ===== Navbar links ===== */
+.navbar .nav-link.text-body:hover,
+.navbar .nav-link.text-body.active {
+    color: var(--blog-link) !important;
+}
+.navbar .nav-link.active {
+    font-weight: 600;
+}
+
+/* Theme toggle: moon in light mode, sun in dark mode */
+.theme-toggle {
+    color: var(--bs-body-color);
+    border: 1px solid var(--bs-border-color);
+}
+.theme-toggle:hover {
+    color: var(--blog-link);
+    border-color: var(--blog-link);
+}
+.theme-toggle .icon-sun,
+[data-bs-theme="dark"] .theme-toggle .icon-moon {
+    display: none;
+}
+[data-bs-theme="dark"] .theme-toggle .icon-sun {
+    display: inline;
+}
+
+/* Search inputs: teal focus ring instead of Bootstrap blue */
+.form-control:focus {
+    border-color: var(--blog-primary);
+    box-shadow: 0 0 0 0.2rem rgba(var(--blog-primary-rgb), 0.25);
+}
+
+/* ===== Home page cards: lift a little on hover ===== */
+.home-posts .card {
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.home-posts .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+/* ===== Back to top button ===== */
+.back-to-top {
+    position: fixed;
+    right: 1.25rem;
+    bottom: 1.25rem;
+    z-index: 1020;
+    width: 2.75rem;
+    height: 2.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.back-to-top[hidden] {
+    display: none;
+}
+
+/* People who turn off animations in their system settings get none here */
+@media (prefers-reduced-motion: reduce) {
+    .home-posts .card {
+        transition: none;
+    }
+    .home-posts .card:hover {
+        transform: none;
+    }
+}
