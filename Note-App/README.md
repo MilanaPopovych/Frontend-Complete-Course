@@ -4,15 +4,9 @@
 
 ## Структура проєкту
 
-```
-Note App/
-├── index.html      -- розмітка сторінки
-├── css/
-│   └── style.css   -- власні стилі (+ Bootstrap)
-├── js/
-│   └── script.js   -- логіка застосунку
-└── README.md
-```
+* index.html  - розмітка сторінки
+* css/style.css - власні стилі (+ Bootstrap)
+* js/script.js - логіка застосунку
 
 ## Запуск
 
