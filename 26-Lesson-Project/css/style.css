@@ -1,0 +1,315 @@
+* {
+    font-family: "Andika", sans-serif;
+}
+body {
+    margin: 0px;
+    background-color: aliceblue;
+}
+.container {
+    max-width: 1000px;
+    width: 98%;
+    height: auto;
+    margin: 10px auto;
+    background-color: white;
+    border: 1px solid gainsboro;
+    box-shadow: 0px 0px 25px rgba(0,0,0,0.1);
+}
+/* Main header */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px;
+}
+/* Search bar style */
+.search-holder form > input[type="search"] {
+    border: 1px solid gainsboro;
+    padding: 10px;
+}
+.search-holder form > button[type="submit"] {
+    background-color: black;
+    color: white;
+    padding: 11px;
+    border: 0px;
+    margin-left: -5px;
+}
+.main-menu {
+    background-color: black;
+    color: white;
+}
+.main-menu > ul {
+    padding: 0px;
+    margin: 0px;
+    list-style-type: none;
+    display: flex;
+    justify-content: start;
+}
+ul.menu-options {
+    display: flex;
+    justify-content: start;
+}
+.main-menu > ul > li > a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: inline-block;
+}
+.main-menu > ul > li > a:hover {
+    background-color: rgb(12, 55, 121);
+
+}
+.drop {
+    padding: 0px;
+    margin: 0px;
+    list-style-type: none;
+    position: absolute;
+    z-index: 10; /* stay above the banner slider */
+    display: none;
+}
+.drop > li > a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    background-color: rgb(12, 55, 121);
+    display: inline-block;
+    width: 100%;
+}
+.drop > li > a:hover {
+    background-color: orange;
+}
+/* Wide screens: the services list drops down on hover */
+@media screen and (min-width: 751px) {
+    .main-menu > ul > li:hover .drop {
+        display: block;
+    }
+}
+.lSPager {
+    margin-top: -35px !important;
+}
+.content-holder {
+    display: flex;
+    justify-content: space-between;
+    background-color: cornflowerblue;
+    border-bottom: 1px solid gainsboro;
+}
+.content-holder .content {
+    padding: 25px;
+    background-color: white;
+    width: 80%;
+}
+.content-holder .content h1 ~ h2 {
+    font-size: 1em;
+    color: darkgrey;
+}
+.sidebar {
+    padding: 25px;
+    width: 20%;
+}
+.sidebar .widget h3 {
+    color: white;
+}
+.sidebar .widget ul,
+.footer-widget ul {
+    list-style-type: none;
+    padding: 0px;
+    margin: 0px;
+}
+.sidebar .widget ul > li > a,
+.footer-widget ul > li > a {
+    color: white;
+    text-decoration: none;
+}
+.sidebar .widget ul > li > a:hover {
+    color: black;
+}
+.footer-widget-holder {
+    display: flex;
+    background-color: black;
+    color: white;
+}
+.footer-widget {
+    padding: 25px;
+    font-size: small;
+}
+.site-footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+.site-footer p {
+    margin: 0px;
+}
+/* Services page */ 
+.services-holder,
+.products-holder {
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+.service,
+.product {
+    padding: 20px;
+    border: 1px solid gainsboro;
+}
+.service a,
+.product a {
+    text-decoration: none;
+    color: teal;
+}
+/* Product page */
+.product img {
+    width: 100%;
+    height: auto;
+}
+.about-holder {
+    padding: 25px;
+}
+/* Contact Page */
+.gmap {
+    width: 100%;
+    height: 400px;
+    border-bottom: 1px solid gainsboro;
+}
+.gmap iframe {
+    width: 100%;
+    height: 400px;
+}
+.contact-details {
+    display: flex;
+    justify-content: space-between;
+}
+.contact-form, .time-contact {
+    padding: 25px;
+    width: 50%;
+}
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+}
+.contact-form form input, .contact-form form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0px;
+}
+.contact-form form button {
+    display: inline-block;
+    width: 105%;
+    padding: 10px;
+}
+
+/* Mobile Menu */
+.mobile-menu {
+    display: none !important;
+}
+/* The checkbox is never visible: the "+" label clicks it for us */
+.menu-toggle {
+    display: none;
+}
+.toggler {
+    color: white;
+    padding: 15px;
+    display: inline-block;
+    cursor: pointer;
+    user-select: none;
+}
+.toggler:hover {
+    background-color: rgb(12, 55, 121);
+}
+/* Services dropdown toggle (used on mobile only) */
+.drop-toggle,
+.services-label {
+    display: none;
+}
+
+/* Responsive Web Design */
+@media screen and (max-width: 750px) {
+    .main-header {
+        display: flex;
+        flex-direction: row;
+        text-align: center;
+    }   
+    ul.mobile-menu {
+        display: flex !important;
+        justify-content: space-between !important;
+    }
+    .main-menu > ul:nth-of-type(2) {
+        flex-direction: row;
+        border-top: 1px solid gainsboro;
+    }
+    /* "Menu +" bar above the options list */
+    .main-menu {
+        display: flex;
+        flex-direction: column;
+    }
+    ul.mobile-menu {
+        order: -1;
+    }
+    ul.menu-options {
+        display: none;
+    }
+    /* Checkbox checked (the "+" was clicked) -> show the menu */
+    .menu-toggle:checked ~ ul.menu-options {
+        display: flex;
+        flex-direction: column;
+    }
+    /* Services list stays hidden until "Services" is clicked */
+    .drop {
+        display: none;
+        position: relative;
+    }
+    .main-menu .drop-toggle:checked ~ .drop {
+        display: block;
+    }
+    /* On mobile show the clickable label instead of the link */
+    .main-menu .services-link {
+        display: none;
+    }
+    .main-menu .services-label {
+        display: block;
+        color: white;
+        padding: 15px;
+        cursor: pointer;
+        user-select: none;
+    }
+    .main-menu .services-label:hover {
+        background-color: rgb(12, 55, 121);
+    }
+    .drop > li > a {
+        display: block;
+        width: auto;
+    }
+    #adaptive img {
+        width:100%;
+    }
+    .content-holder {
+        flex-direction: column;
+    }
+    .content-holder .content,
+    .content-holder .sidebar {
+       width: auto;
+    }
+    .footer-widget-holder {
+        flex-direction: column;
+
+    }
+    .footer-widget-holder .footer-widget {
+        padding: 10px 25px;
+    }
+    /* Services & Products pages: one card per row */
+    .services-holder,
+    .products-holder {
+        grid-template-columns: 1fr;
+    }
+    /* Contact page: form and timings one under another */
+    .contact-details {
+        flex-direction: column;
+    }
+    .contact-form,
+    .time-contact {
+        width: auto;
+    }
+    .contact-form form input,
+    .contact-form form textarea,
+    .contact-form form button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Andika&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightslider/1.1.6/css/lightslider.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <!-- Main header-->
+     <header class="main-header">
+        <!-- Logo Holder -->
+        <div class="logo-holder">
+            <a href="#">
+                <img src="img/clker-free-vector-images-swordfish-295149_1920.png" 
+                    width="50px"
+                    height="auto"
+                    alt="Swordfish Logo">
+            </a>
+        </div>
+        <!--Search Holder-->
+        <div class="search-holder">
+            <form action="" method="get">
+                <input type="search" name="s" placeholder="Search for...">
+                <button type="submit">Search</button>
+            </form>
+        </div>
+        <!--Search Holder-->
+     </header>
+     <!-- Main Menu -->
+      <nav class="main-menu">
+        <!-- Hidden checkbox that stores the open/closed state of the mobile menu -->
+        <input 
+        type="checkbox" 
+        id="menu-toggle"
+        class="menu-toggle">
+        <!-- Responsive Menu -->
+        <ul class="menu-options">
+            <li><a href="index.html">Home</a></li>
+            <li>
+                <!-- Desktop: list opens on hover -->
+                <a href="services.html" class="services-link">Services</a>
+                <!-- Mobile: label that opens/closes the list on click -->
+                <label for="services-toggle" class="services-label">
+                    Services
+                </label>
+                <input type="checkbox" id="services-toggle" class="drop-toggle">
+                <ul class="drop">
+                    <li><a href="#">Service 1</a></li>
+                    <li><a href="#">Service 2</a></li>
+                    <li><a href="#">Service 3</a></li>
+                </ul>
+            </li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <ul class="mobile-menu">
+            <li><a href="#">Menu</a></li>
+            <li><label for="menu-toggle" class="toggler">+</label></li>
+        </ul>
+      </nav>
+      <!-- Map -->
+       <section class="gmap">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d325520.51859564247!2d30.20305384946518!3d50.40143248033152!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4cf4ee15a4505%3A0x764931d2170146fe!2z0JrQuNGX0LIsIDAyMDAw!5e0!3m2!1suk!2sua!4v1795177773481!5m2!1suk!2sua" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+       </section>
+       <!-- Contact Details -->
+        <section class="contact-details">
+            <div class="contact-form">
+                <form action="" method="post">
+                    <label for="c_name">
+                        Name:
+                        <input type="text" name="c_name" id="c_name" placeholder="Name">
+                    </label>
+                    <label for="c_email">
+                        Email:
+                        <input type="text" name="c_email" id="c_email" placeholder="Email">
+                    </label>
+                    <label for="c_phone">
+                        Phone:
+                        <input type="text" name="c_phone" id="c_phone" placeholder="Phone">
+                    </label>
+                    <label for="c_message">
+                        Message:
+                        <textarea name="c_message" id="c_message" cols="30" rows="5"></textarea>
+                    </label>
+                    <button type="submit">Send message</button>
+                </form>
+            </div>
+            <div class="time-contact">
+                <h3>Timings</h3>
+                <p><strong>Mon - Sat</strong> <time datetime="09:00">9:00 AM</time> - 
+                    <time datetime="17:00">5:00 PM</time></p>
+                <hr>
+                <h3>Contact</h3>
+                <p><a href="mailto:someone@something.com">someone@something.com</a></p>
+            </div>
+        </section>
+       <!-- Footer Widgets-->
+        <section class="footer-widget-holder">
+            <div class="footer-widget">
+                <a href="">
+                    <img 
+                    src="img/clker-free-vector-images-swordfish-295149_1920.png" 
+                    width="50px"
+                    height="auto"
+                    alt="Swordfish Logo">
+                </a>
+                <h3>Address</h3>
+                <address>
+                    Lorem ipsum dolor sit amet.
+                </address>
+            </div>
+            <div class="footer-widget">
+                <h4>Sitemap</h4>
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li><a href="">Services</a></li>
+                    <li><a href="">Products</a></li>
+                    <li><a href="">About</a></li>
+                    <li><a href="">Contacts</a></li>
+                </ul>
+            </div>
+        </section>
+        <!-- Site Footer -->
+        <footer class="site-footer">
+            <p><small>Copyright &copy; 2026</small></p>
+        </footer>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Andika&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightslider/1.1.6/css/lightslider.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <!-- Main header-->
+     <header class="main-header">
+        <!-- Logo Holder -->
+        <div class="logo-holder">
+            <a href="#">
+                <img src="img/clker-free-vector-images-swordfish-295149_1920.png" 
+                    width="50px"
+                    height="auto"
+                    alt="Swordfish Logo">
+            </a>
+        </div>
+        <!--Search Holder-->
+        <div class="search-holder">
+            <form action="" method="get">
+                <input type="search" name="s" placeholder="Search for...">
+                <button type="submit">Search</button>
+            </form>
+        </div>
+        <!--Search Holder-->
+     </header>
+     <!-- Main Menu -->
+      <nav class="main-menu">
+        <!-- Hidden checkbox that stores the open/closed state of the mobile menu -->
+        <input 
+        type="checkbox" 
+        id="menu-toggle"
+        class="menu-toggle">
+        <!-- Responsive Menu -->
+        <ul class="menu-options">
+            <li><a href="index.html">Home</a></li>
+            <li>
+                <!-- Desktop: list opens on hover -->
+                <a href="services.html" class="services-link">Services</a>
+                <!-- Mobile: label that opens/closes the list on click -->
+                <label for="services-toggle" class="services-label">
+                    Services
+                </label>
+                <input type="checkbox" id="services-toggle" class="drop-toggle">
+                <ul class="drop">
+                    <li><a href="#">Service 1</a></li>
+                    <li><a href="#">Service 2</a></li>
+                    <li><a href="#">Service 3</a></li>
+                </ul>
+            </li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <ul class="mobile-menu">
+            <li><a href="#">Menu</a></li>
+            <li><label for="menu-toggle" class="toggler">+</label></li>
+        </ul>
+      </nav>
+      <!-- Banner Slider -->
+      <section class="banner-slider">
+        <ul id="adaptive">
+            <li><img src="https://placehold.co/1000x350" alt=""></li>
+            <li><img src="https://placehold.co/1000x350" alt=""></li>
+            <li><img src="https://placehold.co/1000x350" alt=""></li>
+        </ul>
+      </section>
+      <!-- Content Holder -->
+       <section class="content-holder">
+            <main class="content">
+                <h1>Main Heading for Website</h1>
+                <h2>Sub-Heading for Website</h2>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Non natus ipsam dignissimos architecto eveniet voluptates, quidem ducimus, maiores assumenda voluptas minus adipisci error inventore reprehenderit asperiores id voluptatum in ad.</p>
+                <p>Maxime placeat assumenda vitae quos cupiditate ex reprehenderit, laboriosam deserunt facere iste. Quasi excepturi eius deserunt voluptates neque blanditiis, fuga laudantium molestias. Sunt distinctio odio quis dolores autem asperiores molestiae!</p>
+                <p>Assumenda minima saepe, voluptatibus enim, libero velit, vitae et fuga laboriosam accusamus nam soluta. Cum dolorem consectetur ad eius ea architecto accusamus laboriosam odio. Alias nihil sunt maxime corrupti repudiandae.</p>
+            </main>
+            <aside class="sidebar">
+                <div class="widget">
+                    <h3>Follow Us!</h3>
+                    <ul>
+                        <li><a href="">Facebook</a></li>
+                        <li><a href="">Twitter</a></li>
+                        <li><a href="">Instagram</a></li>
+                    </ul>
+                </div>
+            </aside>
+       </section>
+       <!-- Footer Widgets-->
+        <section class="footer-widget-holder">
+            <div class="footer-widget">
+                <a href="">
+                    <img 
+                    src="img/clker-free-vector-images-swordfish-295149_1920.png" 
+                    width="50px"
+                    height="auto"
+                    alt="Swordfish Logo">
+                </a>
+                <h3>Address</h3>
+                <address>
+                    Lorem ipsum dolor sit amet.
+                </address>
+            </div>
+            <div class="footer-widget">
+                <h4>Sitemap</h4>
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li><a href="">Services</a></li>
+                    <li><a href="">Products</a></li>
+                    <li><a href="">About</a></li>
+                    <li><a href="">Contacts</a></li>
+                </ul>
+            </div>
+        </section>
+        <!-- Site Footer -->
+        <footer class="site-footer">
+            <p><small>Copyright &copy; 2026</small></p>
+        </footer>
+</div>
+<!-- Script for Banner slider -->
+<script src="https://code.jquery.com/jquery-4.1.0.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightslider/1.1.6/js/lightslider.min.js"></script>">
+<script>
+    $(document).ready(function() {
+    $('#adaptive').lightSlider({
+        adaptiveHeight:true,
+        item:1,
+        slideMargin:0,
+        loop:true
+    });
+});
+</script>
+</body>
+</html>
