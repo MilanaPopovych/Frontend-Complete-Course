@@ -1,0 +1,51 @@
+/* Title and body keep the line breaks the user typed */
+.note-title,
+.note-body {
+    white-space: pre-wrap;
+    word-break: break-word;
+    cursor: text;
+}
+.note-title {
+    display: inline-block;
+    min-width: 2em;
+    font-weight: 600;
+}
+.note-body {
+    min-height: 4em;
+}
+.note-title:focus,
+.note-body:focus {
+    outline: 2px solid #86b7fe;
+    outline-offset: 2px;
+    border-radius: 2px;
+}
+
+/* Pin button */
+.pin-btn {
+    border: none;
+    background: none;
+    padding: 0 4px;
+    line-height: 1;
+    color: #6c757d;
+    opacity: 0.5;
+}
+.pin-btn svg {
+    width: 1.1em;
+    height: 1.1em;
+    vertical-align: middle;
+}
+.pin-btn:hover {
+    opacity: 1;
+}
+.pin-btn.active {
+    color: #dc3545;
+    opacity: 1;
+}
+
+/* Pinned cards are highlighted */
+.pinned .card {
+    border-color: #ffc107;
+}
+.pinned .card-header {
+    background-color: #fff3cd;
+}
