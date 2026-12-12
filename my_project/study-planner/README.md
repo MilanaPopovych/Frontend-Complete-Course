@@ -12,8 +12,19 @@
 npm install
 npm run dev      # http://localhost:5173
 npm run build    # production-збірка в dist/
+npm test         # тести в режимі спостереження
+npm run test:run # одноразовий запуск тестів
 ```
-Стек: React 19, Vite 7.
+Стек: React 19, Vite 7, Vitest + React Testing Library.
+
+## Тести
+
+Тести запускаються у Vitest із середовищем jsdom. Після кожного тесту `src/test/setup.js` очищає DOM і `localStorage`.
+
+- `src/utils.test.js` перевіряє чисті функції `formatTime`, `truncate`, `validateConcept`.
+- `src/hooks/useLocalStorage.test.js` перевіряє читання, запис і версіонування збережених даних.
+- `src/App.test.jsx` перевіряє користувацькі сценарії: додавання й виконання задач, пошук, перемикання вкладок, додавання концепції, згортання довгого опису, позначку «вивчено».
+- `src/components/FocusTimer.test.jsx` перевіряє таймер із фальшивим часом (`vi.useFakeTimers`): пресети, відлік, паузу, скидання, завершення сесії та cleanup інтервалу.
 
 ---
 
