@@ -3,5 +3,5 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
-  base: '/Frontend-Complete-Course/my_project/study-planner/',
-});
+  base: '/Frontend-Complete-Course/study-planner/',
+})

@@ -16,7 +16,7 @@ export default function App() {
   const [focusMinutes, setFocusMinutes] = useLocalStorage('sp-focus', 0);
   const [activeTab, setActiveTab] = useState('tasks');
 
-  // ---- Задачі: оновлення стану незмінними (immutable) способами ----
+  // Задачі: оновлення стану незмінними (immutable) способами
   function addTask(task) {
     setTasks((prev) => [{ ...task, id: Date.now(), done: false }, ...prev]);
   }
@@ -33,7 +33,7 @@ export default function App() {
     setTasks((prev) => prev.filter((t) => !t.done));
   }
 
-  // ---- Концепції ----
+  // Концепції
   function addConcept(concept) {
     setConcepts((prev) => [{ ...concept, id: `custom-${Date.now()}`, custom: true }, ...prev]);
   }
